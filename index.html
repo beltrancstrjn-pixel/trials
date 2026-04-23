@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrispOps Pro | Factory Transformation Strategy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .active-link { color: #FFD700; border-left: 4px solid #FFD700; background: rgba(255, 215, 0, 0.05); }
+        section { min-height: 100vh; padding-top: 80px; }
+    </style>
+</head>
+<body class="bg-[#020617] text-slate-100 overflow-hidden">
+
+    <header class="fixed top-0 w-full h-16 glass border-b border-slate-800 flex justify-between items-center px-8 z-50">
+        <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[#FFD700] text-3xl">precision_manufacturing</span>
+            <h1 class="text-xl font-extrabold tracking-tighter">CRISPOPS <span class="text-[#FFD700]">PRO</span></h1>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="text-emerald-400 text-xs font-bold flex items-center gap-2">
+                <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span></span>
+                LIVE FACTORY FEED
+            </span>
+            <button class="bg-[#FFD700] text-slate-900 px-4 py-1.5 rounded-full text-xs font-bold hover:scale-105 transition">EXECUTIVE REPORT</button>
+        </div>
+    </header>
+
+    <div class="flex h-screen pt-16">
+        <nav class="w-72 bg-[#0F172A] border-r border-slate-800 flex flex-col py-8">
+            <div class="px-8 mb-10">
+                <p class="text-[10px] text-slate-500 uppercase tracking-widest font-black">Industrial Asset</p>
+                <h2 class="text-lg font-bold">Plant 07-A</h2>
+            </div>
+            <div class="flex-1 space-y-1">
+                <a href="#summary" class="nav-link flex items-center gap-4 px-8 py-3 text-sm font-semibold active-link transition">
+                    <span class="material-symbols-outlined">analytics</span> Strategic Overview
+                </a>
+                <a href="#sipoc" class="nav-link flex items-center gap-4 px-8 py-3 text-sm font-semibold text-slate-400 hover:bg-slate-800 transition">
+                    <span class="material-symbols-outlined">hub</span> SIPOC Map
+                </a>
+                <a href="#analysis" class="nav-link flex items-center gap-4 px-8 py-3 text-sm font-semibold text-slate-400 hover:bg-slate-800 transition">
+                    <span class="material-symbols-outlined">troubleshoot</span> Root Cause
+                </a>
+                <a href="#benchmarking" class="nav-link flex items-center gap-4 px-8 py-3 text-sm font-semibold text-slate-400 hover:bg-slate-800 transition">
+                    <span class="material-symbols-outlined">award_star</span> Benchmarking
+                </a>
+                <a href="#future" class="nav-link flex items-center gap-4 px-8 py-3 text-sm font-semibold text-slate-400 hover:bg-slate-800 transition">
+                    <span class="material-symbols-outlined">rocket_launch</span> Future Vision
+                </a>
+            </div>
+        </nav>
+
+        <main class="flex-1 overflow-y-auto p-12 space-y-24">
+            
+            <section id="summary" class="space-y-10">
+                <h2 class="text-5xl font-black italic">STRATEGIC OVERVIEW</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="glass p-8 rounded-3xl border-l-4 border-red-500">
+                        <p class="text-slate-500 text-xs font-bold uppercase">Raw Material Waste</p>
+                        <h3 class="text-6xl font-black mt-2">8.0%</h3>
+                        <p class="text-red-500 text-xs mt-2 font-bold uppercase">Critical Threshold</p>
+                    </div>
+                    <div class="glass p-8 rounded-3xl border-l-4 border-[#FFD700]">
+                        <p class="text-slate-500 text-xs font-bold uppercase">Machine Downtime</p>
+                        <h3 class="text-6xl font-black mt-2">14h</h3>
+                        <p class="text-slate-400 text-xs mt-2 italic">Unplanned / Week</p>
+                    </div>
+                    <div class="glass p-8 rounded-3xl border-l-4 border-emerald-400">
+                        <p class="text-slate-500 text-xs font-bold uppercase">Production Goal</p>
+                        <h3 class="text-6xl font-black text-emerald-400 mt-2">1,000</h3>
+                        <p class="text-emerald-500 text-xs mt-2 font-bold uppercase">Units / Day</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sipoc" class="space-y-10">
+                <h2 class="text-4xl font-black italic">SIPOC PROCESS MAP</h2>
+                <div class="grid grid-cols-5 gap-4">
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <h4 class="text-[#FFD700] font-black text-xs uppercase mb-4">Suppliers</h4>
+                        <p class="text-[10px] text-slate-400">Potato Farms<br>Oil Refineries<br>Label Vendors</p>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <h4 class="text-[#FFD700] font-black text-xs uppercase mb-4">Inputs</h4>
+                        <p class="text-[10px] text-slate-400">Ingredients<br>COA Specs<br>Shift Plans</p>
+                    </div>
+                    <div class="bg-emerald-500/10 border-2 border-emerald-500 p-6 rounded-2xl text-center scale-110">
+                        <h4 class="text-emerald-400 font-black text-xs uppercase mb-4">Process</h4>
+                        <p class="text-[10px] text-white">Receiving → Cooking → Labeling</p>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <h4 class="text-[#FFD700] font-black text-xs uppercase mb-4">Outputs</h4>
+                        <p class="text-[10px] text-slate-400">Finished Snacks<br>QC Records<br>Waste Logs</p>
+                    </div>
+                    <div class="glass p-6 rounded-2xl text-center">
+                        <h4 class="text-[#FFD700] font-black text-xs uppercase mb-4">Customers</h4>
+                        <p class="text-[10px] text-slate-400">Retailers<br>Distributors<br>Consumers</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="analysis" class="space-y-10">
+                <h2 class="text-4xl font-black italic">ROOT CAUSE ANALYSIS</h2>
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="glass p-8 rounded-3xl space-y-4">
+                        <h4 class="text-[#FFD700] font-bold">The 5 Whys: FIFO Failure</h4>
+                        <ul class="text-xs space-y-2 text-slate-400">
+                            <li class="p-2 bg-slate-800 rounded">1. Products expire? -> Old stock not rotated.</li>
+                            <li class="p-2 bg-slate-800 rounded">2. Why? -> Labels are obsolete/hard to read.</li>
+                            <li class="p-2 bg-slate-800 rounded">3. Why? -> Manual entry errors.</li>
+                            <li class="p-2 bg-emerald-900/30 border border-emerald-500 text-white rounded">Root Cause: Absence of digital tracking.</li>
+                        </ul>
+                    </div>
+                    <div class="glass p-8 rounded-3xl">
+                        <h4 class="text-[#FFD700] font-bold mb-4">Priority Matrix</h4>
+                        <div class="w-full h-40 border-l-2 border-b-2 border-slate-700 relative">
+                            <div class="absolute top-4 left-4 bg-emerald-500 text-[10px] p-1 rounded font-bold">AI LABELING (Quick Win)</div>
+                            <div class="absolute bottom-4 right-4 bg-red-500 text-[10px] p-1 rounded font-bold">LINE OVERHAUL</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="benchmarking" class="space-y-10">
+                <h2 class="text-4xl font-black italic">GLOBAL BENCHMARKING</h2>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="glass p-8 rounded-3xl border-b-4 border-blue-400">
+                        <h4 class="text-xl font-bold text-blue-400">Nestlé</h4>
+                        <p class="text-xs text-slate-400 mt-4 italic">"Monitoring via Zest & Traceability"</p>
+                        <p class="text-3xl font-black mt-4">87% <span class="text-xs font-normal">Waste Red.</span></p>
+                    </div>
+                    <div class="glass p-8 rounded-3xl border-b-4 border-emerald-400">
+                        <h4 class="text-xl font-bold text-emerald-400">HelloFresh</h4>
+                        <p class="text-xs text-slate-400 mt-4 italic">"Make-to-Order Model"</p>
+                        <p class="text-3xl font-black mt-4">ZERO <span class="text-xs font-normal">Inventory</span></p>
+                    </div>
+                    <div class="glass p-8 rounded-3xl border-b-4 border-[#FFD700]">
+                        <h4 class="text-xl font-bold text-[#FFD700]">Walmart</h4>
+                        <p class="text-xs text-slate-400 mt-4 italic">"RFID Tagging at Handoff"</p>
+                        <p class="text-3xl font-black mt-4">99.8% <span class="text-xs font-normal">Accuracy</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="future" class="space-y-10">
+                <h2 class="text-4xl font-black italic">FUTURE DIGITAL TWIN</h2>
+                <div class="glass p-12 rounded-[50px] flex flex-col items-center justify-center text-center space-y-6">
+                    <div class="w-32 h-32 rounded-full bg-slate-900 border-4 border-[#FFD700] flex items-center justify-center text-[#FFD700] animate-pulse">
+                        <span class="material-symbols-outlined text-6xl">rocket_launch</span>
+                    </div>
+                    <h3 class="text-2xl font-bold">AI-Powered Factory Sync</h3>
+                    <p class="text-slate-400 max-w-2xl text-sm">Real-time simulation of every fryer and slicer. Predictive maintenance will alert operators 48h before failure, ensuring the 1,000 units/day goal is never compromised.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        // Interactive Navigation Logic
+        const links = document.querySelectorAll('.nav-link');
+        links.forEach(link => {
+            link.addEventListener('click', (e) => {
+                links.forEach(l => l.classList.remove('active-link', 'text-[#FFD700]'));
+                links.forEach(l => l.classList.add('text-slate-400'));
+                link.classList.add('active-link', 'text-[#FFD700]');
+                link.classList.remove('text-slate-400');
+            });
+        });
+    </script>
+</body>
+</html>
